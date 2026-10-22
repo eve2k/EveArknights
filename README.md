@@ -1,5 +1,5 @@
 # EveArknights
-**Arknights Mrbeast (Only Japan)**
+**Only Japan**
 
 Features: 
 
