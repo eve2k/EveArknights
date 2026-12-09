@@ -8,7 +8,6 @@ Player
 • Attack Range 20×20
 
 Battle
-
 • Instant Win
 • Protection Objective Godmode
 • Dumb Enemy
