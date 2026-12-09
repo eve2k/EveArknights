@@ -5,14 +5,14 @@ Player
 - God Mode for your Operators
 - Infinite SP
 - Operator ATK / DEF / MAX HP modifiers
-- Attack Range 20×20
+- Attack Range 
 
 Battle
 - Instant Win
 - Protection Objective Godmode
 - Dumb Enemy
 - Kill Aura
-- Battle speed at 1× / 2× / 4×
+- Battle speed 
 
 Story
 
